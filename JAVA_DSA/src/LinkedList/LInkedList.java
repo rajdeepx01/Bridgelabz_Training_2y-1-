@@ -1,4 +1,4 @@
-package LinkedList.Basic;
+package LinkedList;
 
 public class LInkedList {
 

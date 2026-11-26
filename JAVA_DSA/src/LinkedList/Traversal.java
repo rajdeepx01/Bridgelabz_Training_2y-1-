@@ -1,4 +1,4 @@
-package LinkedList.Basic;
+package LinkedList;
 
 
 public class Traversal {
@@ -28,6 +28,16 @@ public class Traversal {
             System.out.print(temp.data + " -> ");
             temp = temp.next;
         }System.out.println("null");
+    } public static void findmin(){
+        node slow = head;
+        node fast = head;
+        while(fast != null && fast.next !=null){
+            slow = slow.next;
+            fast = fast.next.next;} if(slow != null){
+            System.out.println("middle element" +slow.data);
+        } else {
+            System.out.println("linked list is empty");
+        }
     }
     public static void main(String[] args) {
         insertatend(10);
@@ -36,6 +46,6 @@ public class Traversal {
         insertatend(40);
         insertatend(50);
 
-        display();}
+        display();
+    findmin();}
 }
-4
